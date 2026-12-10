@@ -7,7 +7,7 @@
 
 > **Bộ AI Agent Skills cao cấp biến video YouTube thành kho tri thức kỹ thuật & chiến lược chuyên sâu theo Tiêu Chuẩn Vàng (Molly Graham Benchmark).**
 
-[🇬🇧 English](README.en.md) · **🇻🇳 Tiếng Việt** · 🌐 **[Trải Nghiệm Live Demo](https://maingocanh1702.github.io/youtube-knowledge-skills/)**
+[🇬🇧 English](README.en.md) · **🇻🇳 Tiếng Việt** · 🌐 **[Trải Nghiệm Live Demo](https://maingocanh1702.github.io/youtube-knowledge-skills/)** · 🚀 **[Agent Skills Hub](https://github.com/maingocanh1702/agent-skills)**
 
 ---
 
